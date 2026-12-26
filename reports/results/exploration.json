@@ -1,0 +1,465 @@
+{
+  "customers": 7043,
+  "churned": 1869,
+  "churn_rate": 0.26537,
+  "association_strength": {
+    "Contract": 0.453001,
+    "Tenure": 0.348645,
+    "Offer": 0.26153,
+    "Internet type": 0.304687,
+    "Online security*": 0.280816,
+    "Premium tech support*": 0.274422,
+    "Dependents": 0.248542,
+    "Payment method": 0.219014,
+    "Age": 0.152494,
+    "Paperless billing": 0.191825,
+    "Device protection*": 0.177125,
+    "Married": 0.150448,
+    "Streaming TV*": 0.037057,
+    "Multiple lines": 0.040102,
+    "Phone service": 0.011942,
+    "Gender": 0.008612
+  },
+  "contract": [
+    {
+      "Contract": "Month-to-Month",
+      "customers": 3610,
+      "churned": 1655,
+      "rate": 0.458449,
+      "low": 0.442248,
+      "high": 0.474738
+    },
+    {
+      "Contract": "One Year",
+      "customers": 1550,
+      "churned": 166,
+      "rate": 0.107097,
+      "low": 0.092662,
+      "high": 0.123474
+    },
+    {
+      "Contract": "Two Year",
+      "customers": 1883,
+      "churned": 48,
+      "rate": 0.025491,
+      "low": 0.01928,
+      "high": 0.033634
+    }
+  ],
+  "internet_type": [
+    {
+      "Internet Type": "Cable",
+      "customers": 830,
+      "churned": 213,
+      "rate": 0.256627,
+      "low": 0.228081,
+      "high": 0.287415
+    },
+    {
+      "Internet Type": "DSL",
+      "customers": 1652,
+      "churned": 307,
+      "rate": 0.185835,
+      "low": 0.167815,
+      "high": 0.205314
+    },
+    {
+      "Internet Type": "Fiber Optic",
+      "customers": 3035,
+      "churned": 1236,
+      "rate": 0.407249,
+      "low": 0.389897,
+      "high": 0.424835
+    },
+    {
+      "Internet Type": "None",
+      "customers": 1526,
+      "churned": 113,
+      "rate": 0.07405,
+      "low": 0.061954,
+      "high": 0.088284
+    }
+  ],
+  "online_security_internet_customers": [
+    {
+      "Online Security": "No",
+      "customers": 3498,
+      "churned": 1461,
+      "rate": 0.417667,
+      "low": 0.401423,
+      "high": 0.434092
+    },
+    {
+      "Online Security": "Yes",
+      "customers": 2019,
+      "churned": 295,
+      "rate": 0.146112,
+      "low": 0.131377,
+      "high": 0.162191
+    }
+  ],
+  "tech_support_internet_customers": [
+    {
+      "Premium Tech Support": "No",
+      "customers": 3473,
+      "churned": 1446,
+      "rate": 0.416355,
+      "low": 0.400061,
+      "high": 0.432833
+    },
+    {
+      "Premium Tech Support": "Yes",
+      "customers": 2044,
+      "churned": 310,
+      "rate": 0.151663,
+      "low": 0.136768,
+      "high": 0.167866
+    }
+  ],
+  "fiber_monthly": {
+    "customers": 1882,
+    "churned": 1107,
+    "rate": 0.588204,
+    "share_of_customers": 0.267216,
+    "share_of_churners": 0.592295
+  },
+  "monthly_tenure": [
+    {
+      "Tenure in Months": "0-3",
+      "customers": 1003,
+      "churned": 595,
+      "rate": 0.59322,
+      "low": 0.56252,
+      "high": 0.62321
+    },
+    {
+      "Tenure in Months": "4-12",
+      "customers": 910,
+      "churned": 429,
+      "rate": 0.471429,
+      "low": 0.439184,
+      "high": 0.503914
+    },
+    {
+      "Tenure in Months": "13-24",
+      "customers": 686,
+      "churned": 278,
+      "rate": 0.405248,
+      "low": 0.369136,
+      "high": 0.442415
+    },
+    {
+      "Tenure in Months": "25-48",
+      "customers": 715,
+      "churned": 264,
+      "rate": 0.369231,
+      "low": 0.334644,
+      "high": 0.405215
+    },
+    {
+      "Tenure in Months": "49-72",
+      "customers": 296,
+      "churned": 89,
+      "rate": 0.300676,
+      "low": 0.251264,
+      "high": 0.355195
+    }
+  ],
+  "joined": {
+    "joined": 454,
+    "rate_all": 0.26537,
+    "rate_without_joined": 0.283655,
+    "rate_first_three_months": 0.56803,
+    "churned_first_three_months": 597
+  },
+  "median_monthly_charge": [
+    {
+      "index": "All customers",
+      "retained": 64.425,
+      "churned": 79.65,
+      "churn_rate": 0.26537,
+      "customers": 7043.0
+    },
+    {
+      "index": "Fiber",
+      "retained": 94.8,
+      "churned": 87.125,
+      "churn_rate": 0.407249,
+      "customers": 3035.0
+    },
+    {
+      "index": "Cable",
+      "retained": 59.7,
+      "churned": 55.0,
+      "churn_rate": 0.256627,
+      "customers": 830.0
+    },
+    {
+      "index": "DSL",
+      "retained": 59.8,
+      "churned": 49.15,
+      "churn_rate": 0.185835,
+      "customers": 1652.0
+    },
+    {
+      "index": "No internet",
+      "retained": 20.15,
+      "churned": 20.0,
+      "churn_rate": 0.07405,
+      "customers": 1526.0
+    }
+  ],
+  "offers": [
+    {
+      "offer": "Offer E",
+      "customers": 805,
+      "churn_rate": 0.529193,
+      "tenure_min": 1,
+      "tenure_max": 10,
+      "expected_from_tenure": 0.49831
+    },
+    {
+      "offer": "Offer D",
+      "customers": 602,
+      "churn_rate": 0.267442,
+      "tenure_min": 10,
+      "tenure_max": 23,
+      "expected_from_tenure": 0.302932
+    },
+    {
+      "offer": "Offer C",
+      "customers": 415,
+      "churn_rate": 0.228916,
+      "tenure_min": 24,
+      "tenure_max": 39,
+      "expected_from_tenure": 0.222448
+    },
+    {
+      "offer": "Offer B",
+      "customers": 824,
+      "churn_rate": 0.122573,
+      "tenure_min": 40,
+      "tenure_max": 65,
+      "expected_from_tenure": 0.139212
+    },
+    {
+      "offer": "Offer A",
+      "customers": 520,
+      "churn_rate": 0.067308,
+      "tenure_min": 66,
+      "tenure_max": 72,
+      "expected_from_tenure": 0.060397
+    },
+    {
+      "offer": "None",
+      "customers": 3877,
+      "churn_rate": 0.271086,
+      "tenure_min": 1,
+      "tenure_max": 72,
+      "expected_from_tenure": 0.27007
+    }
+  ],
+  "support_addons": {
+    "Fiber": [
+      {
+        "index": "Neither",
+        "customers": 1343,
+        "churned": 883,
+        "rate": 0.657483,
+        "low": 0.631686,
+        "high": 0.682382
+      },
+      {
+        "index": "One of them",
+        "customers": 467,
+        "churned": 203,
+        "rate": 0.43469,
+        "low": 0.390443,
+        "high": 0.480001
+      },
+      {
+        "index": "Both",
+        "customers": 72,
+        "churned": 21,
+        "rate": 0.291667,
+        "low": 0.199381,
+        "high": 0.405057
+      }
+    ],
+    "DSL or cable": [
+      {
+        "index": "Neither",
+        "customers": 653,
+        "churned": 302,
+        "rate": 0.462481,
+        "low": 0.42457,
+        "high": 0.50083
+      },
+      {
+        "index": "One of them",
+        "customers": 438,
+        "churned": 120,
+        "rate": 0.273973,
+        "low": 0.234306,
+        "high": 0.31757
+      },
+      {
+        "index": "Both",
+        "customers": 119,
+        "churned": 27,
+        "rate": 0.226891,
+        "low": 0.160877,
+        "high": 0.309986
+      }
+    ]
+  },
+  "referrals": [
+    {
+      "Number of Referrals": "0",
+      "customers": 3821,
+      "churned": 1245,
+      "rate": 0.325831,
+      "low": 0.311152,
+      "high": 0.34086
+    },
+    {
+      "Number of Referrals": "1",
+      "customers": 1086,
+      "churned": 507,
+      "rate": 0.466851,
+      "low": 0.437348,
+      "high": 0.496588
+    },
+    {
+      "Number of Referrals": "2",
+      "customers": 236,
+      "churned": 26,
+      "rate": 0.110169,
+      "low": 0.076299,
+      "high": 0.156527
+    },
+    {
+      "Number of Referrals": "3",
+      "customers": 255,
+      "churned": 32,
+      "rate": 0.12549,
+      "low": 0.09031,
+      "high": 0.171786
+    },
+    {
+      "Number of Referrals": "4",
+      "customers": 236,
+      "churned": 18,
+      "rate": 0.076271,
+      "low": 0.048787,
+      "high": 0.117329
+    },
+    {
+      "Number of Referrals": "5",
+      "customers": 264,
+      "churned": 21,
+      "rate": 0.079545,
+      "low": 0.052614,
+      "high": 0.118537
+    },
+    {
+      "Number of Referrals": "6",
+      "customers": 221,
+      "churned": 8,
+      "rate": 0.036199,
+      "low": 0.018455,
+      "high": 0.069792
+    },
+    {
+      "Number of Referrals": "7",
+      "customers": 248,
+      "churned": 6,
+      "rate": 0.024194,
+      "low": 0.011134,
+      "high": 0.051768
+    },
+    {
+      "Number of Referrals": "8",
+      "customers": 213,
+      "churned": 2,
+      "rate": 0.00939,
+      "low": 0.002579,
+      "high": 0.033583
+    },
+    {
+      "Number of Referrals": "9+",
+      "customers": 463,
+      "churned": 4,
+      "rate": 0.008639,
+      "low": 0.003365,
+      "high": 0.022
+    }
+  ],
+  "churn_category_share": {
+    "Competitor": 0.449973,
+    "Attitude": 0.168004,
+    "Dissatisfaction": 0.162119,
+    "Price": 0.112895,
+    "Other": 0.107009
+  },
+  "top_reasons": [
+    {
+      "Churn Reason": "Competitor had better devices",
+      "customers": 313,
+      "category": "Competitor"
+    },
+    {
+      "Churn Reason": "Competitor made better offer",
+      "customers": 311,
+      "category": "Competitor"
+    },
+    {
+      "Churn Reason": "Attitude of support person",
+      "customers": 220,
+      "category": "Attitude"
+    },
+    {
+      "Churn Reason": "Don't know",
+      "customers": 130,
+      "category": "Other"
+    },
+    {
+      "Churn Reason": "Competitor offered more data",
+      "customers": 117,
+      "category": "Competitor"
+    },
+    {
+      "Churn Reason": "Competitor offered higher download speeds",
+      "customers": 100,
+      "category": "Competitor"
+    },
+    {
+      "Churn Reason": "Attitude of service provider",
+      "customers": 94,
+      "category": "Attitude"
+    },
+    {
+      "Churn Reason": "Price too high",
+      "customers": 78,
+      "category": "Price"
+    },
+    {
+      "Churn Reason": "Product dissatisfaction",
+      "customers": 77,
+      "category": "Dissatisfaction"
+    },
+    {
+      "Churn Reason": "Network reliability",
+      "customers": 72,
+      "category": "Dissatisfaction"
+    }
+  ],
+  "revenue": {
+    "total_revenue": 21371131.69,
+    "top_20_percent_share": 0.516366,
+    "monthly_charges": 456116.6,
+    "monthly_charges_churned": 139130.85,
+    "share_monthly_charges_churned": 0.305034,
+    "share_monthly_charges_fiber": 0.609057
+  }
+}

@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data (see README, "Dataset")
+*.csv
+*.xls
+*.xlsx
+*.zip
+/data/
+
+# Tableau files that embed a copy of the data
+*.twbx
+*.tdsx
+*.hyper
+*.twbr
+
+# Local files
+*.log
+.env
+
+# The final report is the only PDF in the project
+*.pdf
+!/reports/telco_customer_churn_final_report.pdf
+
+# Editors, tools and temporary files
+.idea/
+.vscode/
+*.local.json
+.DS_Store
+Thumbs.db
+*.tmp
+~$*

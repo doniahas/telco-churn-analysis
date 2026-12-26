@@ -1,0 +1,327 @@
+{
+  "rules": {
+    "New fiber, monthly": "Month-to-month, fiber, tenure up to 12 months",
+    "Established fiber, monthly": "Month-to-month, fiber, tenure above 12 months",
+    "New DSL/cable, monthly": "Month-to-month, DSL or cable, tenure up to 12 months",
+    "Established DSL/cable, monthly": "Month-to-month, DSL or cable, tenure above 12 months",
+    "Phone only, monthly": "Month-to-month, no internet service",
+    "One-year contract": "One-year contract, any service",
+    "Two-year contract": "Two-year contract, any service"
+  },
+  "profile": [
+    {
+      "segment": "New fiber, monthly",
+      "customers": 839,
+      "churned": 615,
+      "monthly_charges": 68857.9,
+      "churned_charges": 50721.3,
+      "churn_rate": 0.733015,
+      "share_of_customers": 0.119125,
+      "share_of_churned_charges": 0.364558,
+      "low": 0.702069,
+      "high": 0.761838,
+      "median_tenure": 4.0,
+      "median_charge": 80.1,
+      "mean_addons": 2.49702,
+      "has_support": 0.16329,
+      "aged_65_plus": 0.20739
+    },
+    {
+      "segment": "Established fiber, monthly",
+      "customers": 1043,
+      "churned": 492,
+      "monthly_charges": 94625.8,
+      "churned_charges": 44872.8,
+      "churn_rate": 0.471716,
+      "share_of_customers": 0.14809,
+      "share_of_churned_charges": 0.322522,
+      "low": 0.44158,
+      "high": 0.50206,
+      "median_tenure": 31.0,
+      "median_charge": 90.7,
+      "mean_addons": 3.697028,
+      "has_support": 0.385427,
+      "aged_65_plus": 0.241611
+    },
+    {
+      "segment": "New DSL/cable, monthly",
+      "customers": 691,
+      "churned": 321,
+      "monthly_charges": 34186.05,
+      "churned_charges": 15808.9,
+      "churn_rate": 0.464544,
+      "share_of_customers": 0.098112,
+      "share_of_churned_charges": 0.113626,
+      "low": 0.427656,
+      "high": 0.501824,
+      "median_tenure": 3.0,
+      "median_charge": 49.4,
+      "mean_addons": 2.335745,
+      "has_support": 0.377713,
+      "aged_65_plus": 0.083936
+    },
+    {
+      "segment": "Established DSL/cable, monthly",
+      "customers": 519,
+      "churned": 128,
+      "monthly_charges": 28522.15,
+      "churned_charges": 7446.25,
+      "churn_rate": 0.246628,
+      "share_of_customers": 0.07369,
+      "share_of_churned_charges": 0.05352,
+      "low": 0.211495,
+      "high": 0.285484,
+      "median_tenure": 26.0,
+      "median_charge": 54.5,
+      "mean_addons": 3.254335,
+      "has_support": 0.570328,
+      "aged_65_plus": 0.100193
+    },
+    {
+      "segment": "Phone only, monthly",
+      "customers": 518,
+      "churned": 99,
+      "monthly_charges": 10574.25,
+      "churned_charges": 1997.85,
+      "churn_rate": 0.19112,
+      "share_of_customers": 0.073548,
+      "share_of_churned_charges": 0.01436,
+      "low": 0.159582,
+      "high": 0.227204,
+      "median_tenure": 5.0,
+      "median_charge": 20.05,
+      "mean_addons": 0.0,
+      "has_support": 0.0,
+      "aged_65_plus": 0.011583
+    },
+    {
+      "segment": "One-year contract",
+      "customers": 1550,
+      "churned": 166,
+      "monthly_charges": 101770.3,
+      "churned_charges": 14118.45,
+      "churn_rate": 0.107097,
+      "share_of_customers": 0.220077,
+      "share_of_churned_charges": 0.101476,
+      "low": 0.092662,
+      "high": 0.123474,
+      "median_tenure": 43.0,
+      "median_charge": 69.85,
+      "mean_addons": 3.524516,
+      "has_support": 0.541935,
+      "aged_65_plus": 0.172258
+    },
+    {
+      "segment": "Two-year contract",
+      "customers": 1883,
+      "churned": 48,
+      "monthly_charges": 117580.15,
+      "churned_charges": 4165.3,
+      "churn_rate": 0.025491,
+      "share_of_customers": 0.267358,
+      "share_of_churned_charges": 0.029938,
+      "low": 0.01928,
+      "high": 0.033634,
+      "median_tenure": 62.0,
+      "median_charge": 67.2,
+      "mean_addons": 3.647902,
+      "has_support": 0.545937,
+      "aged_65_plus": 0.176845
+    }
+  ],
+  "association_with_churn": 0.543461,
+  "held_out": [
+    {
+      "segment": "New fiber, monthly",
+      "train_rate": 0.741405,
+      "test_rate": 0.7,
+      "test_customers": 170
+    },
+    {
+      "segment": "Established fiber, monthly",
+      "train_rate": 0.477684,
+      "test_rate": 0.448598,
+      "test_customers": 214
+    },
+    {
+      "segment": "New DSL/cable, monthly",
+      "train_rate": 0.458182,
+      "test_rate": 0.489362,
+      "test_customers": 141
+    },
+    {
+      "segment": "Established DSL/cable, monthly",
+      "train_rate": 0.244706,
+      "test_rate": 0.255319,
+      "test_customers": 94
+    },
+    {
+      "segment": "Phone only, monthly",
+      "train_rate": 0.19802,
+      "test_rate": 0.166667,
+      "test_customers": 114
+    },
+    {
+      "segment": "One-year contract",
+      "train_rate": 0.102834,
+      "test_rate": 0.12381,
+      "test_customers": 315
+    },
+    {
+      "segment": "Two-year contract",
+      "train_rate": 0.026281,
+      "test_rate": 0.022161,
+      "test_customers": 361
+    }
+  ],
+  "held_out_auc": 0.821078,
+  "kmeans_quality": [
+    {
+      "clusters": 2,
+      "silhouette": 0.211354,
+      "inertia": 37920.039493,
+      "stability": 0.986835,
+      "stability_min": 0.954519,
+      "smallest_share": 0.486866
+    },
+    {
+      "clusters": 3,
+      "silhouette": 0.220024,
+      "inertia": 32203.922086,
+      "stability": 0.98431,
+      "stability_min": 0.964524,
+      "smallest_share": 0.182451
+    },
+    {
+      "clusters": 4,
+      "silhouette": 0.203446,
+      "inertia": 27962.67469,
+      "stability": 0.97426,
+      "stability_min": 0.933256,
+      "smallest_share": 0.169956
+    },
+    {
+      "clusters": 5,
+      "silhouette": 0.198018,
+      "inertia": 25539.596176,
+      "stability": 0.976581,
+      "stability_min": 0.954643,
+      "smallest_share": 0.124095
+    },
+    {
+      "clusters": 6,
+      "silhouette": 0.188603,
+      "inertia": 23488.71913,
+      "stability": 0.965767,
+      "stability_min": 0.952303,
+      "smallest_share": 0.119125
+    },
+    {
+      "clusters": 7,
+      "silhouette": 0.197786,
+      "inertia": 21792.066348,
+      "stability": 0.967536,
+      "stability_min": 0.882885,
+      "smallest_share": 0.067585
+    },
+    {
+      "clusters": 8,
+      "silhouette": 0.201544,
+      "inertia": 20501.920238,
+      "stability": 0.971306,
+      "stability_min": 0.959459,
+      "smallest_share": 0.066165
+    }
+  ],
+  "kmeans_chosen_k": 3,
+  "kmeans_chosen_clusters": [
+    {
+      "cluster": "Cluster 1",
+      "Tenure in Months": 42.738104,
+      "Monthly Charge": 86.902556,
+      "Avg Monthly GB Download": 17.255552,
+      "Avg Monthly Long Distance Charges": 24.279633,
+      "Number of Referrals": 2.282693,
+      "Age": 55.359182,
+      "Add-ons": 4.798731,
+      "customers": 2837,
+      "rate": 0.281283
+    },
+    {
+      "cluster": "Cluster 2",
+      "Tenure in Months": 33.737743,
+      "Monthly Charge": 76.311479,
+      "Avg Monthly GB Download": 56.057588,
+      "Avg Monthly Long Distance Charges": 22.562887,
+      "Number of Referrals": 2.245914,
+      "Age": 26.715953,
+      "Add-ons": 4.279377,
+      "customers": 1285,
+      "rate": 0.251362
+    },
+    {
+      "cluster": "Cluster 3",
+      "Tenure in Months": 21.738788,
+      "Monthly Charge": 38.176583,
+      "Avg Monthly GB Download": 8.045875,
+      "Avg Monthly Long Distance Charges": 21.85049,
+      "Number of Referrals": 1.501198,
+      "Age": 46.62239,
+      "Add-ons": 0.846628,
+      "customers": 2921,
+      "rate": 0.256077
+    }
+  ],
+  "comparison": [
+    {
+      "method": "K-Means, 2 clusters",
+      "groups": 2,
+      "cramers_v": 0.042493,
+      "held_out_auc": 0.540169
+    },
+    {
+      "method": "K-Means, 3 clusters",
+      "groups": 3,
+      "cramers_v": 0.029843,
+      "held_out_auc": 0.51478
+    },
+    {
+      "method": "K-Means, 4 clusters",
+      "groups": 4,
+      "cramers_v": 0.395719,
+      "held_out_auc": 0.737039
+    },
+    {
+      "method": "K-Means, 5 clusters",
+      "groups": 5,
+      "cramers_v": 0.412039,
+      "held_out_auc": 0.758377
+    },
+    {
+      "method": "K-Means, 6 clusters",
+      "groups": 6,
+      "cramers_v": 0.398801,
+      "held_out_auc": 0.751284
+    },
+    {
+      "method": "K-Means, 7 clusters",
+      "groups": 7,
+      "cramers_v": 0.401862,
+      "held_out_auc": 0.755234
+    },
+    {
+      "method": "K-Means, 8 clusters",
+      "groups": 8,
+      "cramers_v": 0.411857,
+      "held_out_auc": 0.757302
+    },
+    {
+      "method": "Business segments",
+      "groups": 7,
+      "cramers_v": 0.543461,
+      "held_out_auc": 0.821078
+    }
+  ],
+  "fiber_monthly_share_of_customers": 0.267216,
+  "fiber_monthly_share_of_churned_charges": 0.687081
+}

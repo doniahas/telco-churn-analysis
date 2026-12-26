@@ -1,0 +1,514 @@
+{
+  "historical": {
+    "customers": 7043.0,
+    "churned": 1869.0,
+    "monthly_charges": 456116.6,
+    "churned_charges": 139130.85,
+    "churn_rate": 0.26537,
+    "share_of_customers": 1.0,
+    "share_of_churned_charges": 1.0
+  },
+  "historical_by_segment": [
+    {
+      "segment": "New fiber, monthly",
+      "customers": 839,
+      "churned": 615,
+      "monthly_charges": 68857.9,
+      "churned_charges": 50721.3,
+      "churn_rate": 0.733015,
+      "share_of_customers": 0.119125,
+      "share_of_churned_charges": 0.364558
+    },
+    {
+      "segment": "Established fiber, monthly",
+      "customers": 1043,
+      "churned": 492,
+      "monthly_charges": 94625.8,
+      "churned_charges": 44872.8,
+      "churn_rate": 0.471716,
+      "share_of_customers": 0.14809,
+      "share_of_churned_charges": 0.322522
+    },
+    {
+      "segment": "New DSL/cable, monthly",
+      "customers": 691,
+      "churned": 321,
+      "monthly_charges": 34186.05,
+      "churned_charges": 15808.9,
+      "churn_rate": 0.464544,
+      "share_of_customers": 0.098112,
+      "share_of_churned_charges": 0.113626
+    },
+    {
+      "segment": "Established DSL/cable, monthly",
+      "customers": 519,
+      "churned": 128,
+      "monthly_charges": 28522.15,
+      "churned_charges": 7446.25,
+      "churn_rate": 0.246628,
+      "share_of_customers": 0.07369,
+      "share_of_churned_charges": 0.05352
+    },
+    {
+      "segment": "Phone only, monthly",
+      "customers": 518,
+      "churned": 99,
+      "monthly_charges": 10574.25,
+      "churned_charges": 1997.85,
+      "churn_rate": 0.19112,
+      "share_of_customers": 0.073548,
+      "share_of_churned_charges": 0.01436
+    },
+    {
+      "segment": "One-year contract",
+      "customers": 1550,
+      "churned": 166,
+      "monthly_charges": 101770.3,
+      "churned_charges": 14118.45,
+      "churn_rate": 0.107097,
+      "share_of_customers": 0.220077,
+      "share_of_churned_charges": 0.101476
+    },
+    {
+      "segment": "Two-year contract",
+      "customers": 1883,
+      "churned": 48,
+      "monthly_charges": 117580.15,
+      "churned_charges": 4165.3,
+      "churn_rate": 0.025491,
+      "share_of_customers": 0.267358,
+      "share_of_churned_charges": 0.029938
+    }
+  ],
+  "gains": [
+    {
+      "group": 1,
+      "customers": 140,
+      "churned": 125,
+      "predicted": 0.8466,
+      "rate": 0.892857,
+      "lift": 3.363732,
+      "cumulative_share_of_churners": 0.334225
+    },
+    {
+      "group": 2,
+      "customers": 141,
+      "churned": 96,
+      "predicted": 0.664352,
+      "rate": 0.680851,
+      "lift": 2.565024,
+      "cumulative_share_of_churners": 0.590909
+    },
+    {
+      "group": 3,
+      "customers": 141,
+      "churned": 65,
+      "predicted": 0.470563,
+      "rate": 0.460993,
+      "lift": 1.736735,
+      "cumulative_share_of_churners": 0.764706
+    },
+    {
+      "group": 4,
+      "customers": 141,
+      "churned": 44,
+      "predicted": 0.309633,
+      "rate": 0.312057,
+      "lift": 1.175636,
+      "cumulative_share_of_churners": 0.882353
+    },
+    {
+      "group": 5,
+      "customers": 141,
+      "churned": 27,
+      "predicted": 0.188875,
+      "rate": 0.191489,
+      "lift": 0.721413,
+      "cumulative_share_of_churners": 0.954545
+    },
+    {
+      "group": 6,
+      "customers": 141,
+      "churned": 10,
+      "predicted": 0.095076,
+      "rate": 0.070922,
+      "lift": 0.26719,
+      "cumulative_share_of_churners": 0.981283
+    },
+    {
+      "group": 7,
+      "customers": 141,
+      "churned": 5,
+      "predicted": 0.042069,
+      "rate": 0.035461,
+      "lift": 0.133595,
+      "cumulative_share_of_churners": 0.994652
+    },
+    {
+      "group": 8,
+      "customers": 141,
+      "churned": 1,
+      "predicted": 0.020054,
+      "rate": 0.007092,
+      "lift": 0.026719,
+      "cumulative_share_of_churners": 0.997326
+    },
+    {
+      "group": 9,
+      "customers": 141,
+      "churned": 1,
+      "predicted": 0.009494,
+      "rate": 0.007092,
+      "lift": 0.026719,
+      "cumulative_share_of_churners": 1.0
+    },
+    {
+      "group": 10,
+      "customers": 141,
+      "churned": 0,
+      "predicted": 0.002867,
+      "rate": 0.0,
+      "lift": 0.0,
+      "cumulative_share_of_churners": 1.0
+    }
+  ],
+  "risk_bands_test": [
+    {
+      "band": "Low",
+      "customers": 790,
+      "predicted": 0.048298,
+      "observed": 0.039241,
+      "share_of_churners": 0.082888
+    },
+    {
+      "band": "Moderate",
+      "customers": 290,
+      "predicted": 0.332972,
+      "observed": 0.317241,
+      "share_of_churners": 0.245989
+    },
+    {
+      "band": "High",
+      "customers": 187,
+      "predicted": 0.631028,
+      "observed": 0.668449,
+      "share_of_churners": 0.334225
+    },
+    {
+      "band": "Very high",
+      "customers": 142,
+      "predicted": 0.845243,
+      "observed": 0.887324,
+      "share_of_churners": 0.336898
+    }
+  ],
+  "risk_band_limits": {
+    "Low": 0.0,
+    "Moderate": 0.2,
+    "High": 0.5,
+    "Very high": 0.75
+  },
+  "assumptions": {
+    "contact_cost": 40.0,
+    "effectiveness": 0.2,
+    "horizon_months": 12,
+    "margin": 0.5
+  },
+  "value_threshold": 0.45,
+  "scenario": [
+    {
+      "policy": "Contact everyone",
+      "contacted": 1409.0,
+      "churners_reached": 374.0,
+      "precision": 0.265436,
+      "recall": 1.0,
+      "cost": 56360.0,
+      "benefit": 33417.42,
+      "net_value": -22942.58,
+      "share_of_perfect": -1.216552
+    },
+    {
+      "policy": "Fiber customers with monthly contracts",
+      "contacted": 384.0,
+      "churners_reached": 215.0,
+      "precision": 0.559896,
+      "recall": 0.574866,
+      "cost": 15360.0,
+      "benefit": 21994.86,
+      "net_value": 6634.86,
+      "share_of_perfect": 0.35182
+    },
+    {
+      "policy": "Risk of at least 37% (best F1)",
+      "contacted": 431.0,
+      "churners_reached": 290.0,
+      "precision": 0.672854,
+      "recall": 0.775401,
+      "cost": 17240.0,
+      "benefit": 26837.7,
+      "net_value": 9597.7,
+      "share_of_perfect": 0.508927
+    },
+    {
+      "policy": "Risk of at least 45% (best value)",
+      "contacted": 367.0,
+      "churners_reached": 267.0,
+      "precision": 0.72752,
+      "recall": 0.713904,
+      "cost": 14680.0,
+      "benefit": 24776.7,
+      "net_value": 10096.7,
+      "share_of_perfect": 0.535387
+    },
+    {
+      "policy": "Expected benefit above cost",
+      "contacted": 345.0,
+      "churners_reached": 242.0,
+      "precision": 0.701449,
+      "recall": 0.647059,
+      "cost": 13800.0,
+      "benefit": 24423.18,
+      "net_value": 10623.18,
+      "share_of_perfect": 0.563304
+    }
+  ],
+  "perfect_knowledge": {
+    "contacted": 344,
+    "churners_reached": 344,
+    "precision": 1.0,
+    "recall": 0.919786,
+    "cost": 13760.0,
+    "benefit": 32618.7,
+    "net_value": 18858.7
+  },
+  "scenario_interval": {
+    "low": 8695.558,
+    "high": 12715.034
+  },
+  "sensitivity": [
+    {
+      "contact_cost": 20,
+      "effectiveness": 0.05,
+      "net_value": 502.23,
+      "contacted": 90
+    },
+    {
+      "contact_cost": 20,
+      "effectiveness": 0.1,
+      "net_value": 5311.59,
+      "contacted": 345
+    },
+    {
+      "contact_cost": 20,
+      "effectiveness": 0.2,
+      "net_value": 19249.64,
+      "contacted": 512
+    },
+    {
+      "contact_cost": 20,
+      "effectiveness": 0.3,
+      "net_value": 35312.51,
+      "contacted": 611
+    },
+    {
+      "contact_cost": 20,
+      "effectiveness": 0.4,
+      "net_value": 50817.92,
+      "contacted": 668
+    },
+    {
+      "contact_cost": 30,
+      "effectiveness": 0.05,
+      "net_value": 0.0,
+      "contacted": 0
+    },
+    {
+      "contact_cost": 30,
+      "effectiveness": 0.1,
+      "net_value": 2556.57,
+      "contacted": 223
+    },
+    {
+      "contact_cost": 30,
+      "effectiveness": 0.2,
+      "net_value": 15041.58,
+      "contacted": 432
+    },
+    {
+      "contact_cost": 30,
+      "effectiveness": 0.3,
+      "net_value": 28874.46,
+      "contacted": 512
+    },
+    {
+      "contact_cost": 30,
+      "effectiveness": 0.4,
+      "net_value": 44953.56,
+      "contacted": 580
+    },
+    {
+      "contact_cost": 40,
+      "effectiveness": 0.05,
+      "net_value": 0.0,
+      "contacted": 0
+    },
+    {
+      "contact_cost": 40,
+      "effectiveness": 0.1,
+      "net_value": 1004.46,
+      "contacted": 90
+    },
+    {
+      "contact_cost": 40,
+      "effectiveness": 0.2,
+      "net_value": 10623.18,
+      "contacted": 345
+    },
+    {
+      "contact_cost": 40,
+      "effectiveness": 0.3,
+      "net_value": 24559.17,
+      "contacted": 453
+    },
+    {
+      "contact_cost": 40,
+      "effectiveness": 0.4,
+      "net_value": 38499.28,
+      "contacted": 512
+    },
+    {
+      "contact_cost": 60,
+      "effectiveness": 0.05,
+      "net_value": 0.0,
+      "contacted": 0
+    },
+    {
+      "contact_cost": 60,
+      "effectiveness": 0.1,
+      "net_value": 0.0,
+      "contacted": 0
+    },
+    {
+      "contact_cost": 60,
+      "effectiveness": 0.2,
+      "net_value": 5113.14,
+      "contacted": 223
+    },
+    {
+      "contact_cost": 60,
+      "effectiveness": 0.3,
+      "net_value": 15934.77,
+      "contacted": 345
+    },
+    {
+      "contact_cost": 60,
+      "effectiveness": 0.4,
+      "net_value": 30083.16,
+      "contacted": 432
+    },
+    {
+      "contact_cost": 80,
+      "effectiveness": 0.05,
+      "net_value": 0.0,
+      "contacted": 0
+    },
+    {
+      "contact_cost": 80,
+      "effectiveness": 0.1,
+      "net_value": 0.0,
+      "contacted": 0
+    },
+    {
+      "contact_cost": 80,
+      "effectiveness": 0.2,
+      "net_value": 2008.92,
+      "contacted": 90
+    },
+    {
+      "contact_cost": 80,
+      "effectiveness": 0.3,
+      "net_value": 10083.63,
+      "contacted": 264
+    },
+    {
+      "contact_cost": 80,
+      "effectiveness": 0.4,
+      "net_value": 21246.36,
+      "contacted": 345
+    }
+  ],
+  "current_customers": [
+    {
+      "segment": "New fiber, monthly",
+      "current_customers": 224.0,
+      "high_risk_customers": 153.0,
+      "average_risk": 0.570504,
+      "monthly_charges": 18136.6,
+      "risk_weighted_charges": 10364.569531,
+      "share_of_risk_weighted": 0.197728
+    },
+    {
+      "segment": "Established fiber, monthly",
+      "current_customers": 551.0,
+      "high_risk_customers": 128.0,
+      "average_risk": 0.33692,
+      "monthly_charges": 49753.0,
+      "risk_weighted_charges": 16898.979248,
+      "share_of_risk_weighted": 0.322387
+    },
+    {
+      "segment": "New DSL/cable, monthly",
+      "current_customers": 370.0,
+      "high_risk_customers": 74.0,
+      "average_risk": 0.349262,
+      "monthly_charges": 18377.15,
+      "risk_weighted_charges": 6299.308031,
+      "share_of_risk_weighted": 0.120174
+    },
+    {
+      "segment": "Established DSL/cable, monthly",
+      "current_customers": 391.0,
+      "high_risk_customers": 18.0,
+      "average_risk": 0.191577,
+      "monthly_charges": 21075.9,
+      "risk_weighted_charges": 3960.361816,
+      "share_of_risk_weighted": 0.075553
+    },
+    {
+      "segment": "Phone only, monthly",
+      "current_customers": 419.0,
+      "high_risk_customers": 13.0,
+      "average_risk": 0.167742,
+      "monthly_charges": 8576.4,
+      "risk_weighted_charges": 1433.807553,
+      "share_of_risk_weighted": 0.027353
+    },
+    {
+      "segment": "One-year contract",
+      "current_customers": 1384.0,
+      "high_risk_customers": 24.0,
+      "average_risk": 0.082067,
+      "monthly_charges": 87651.85,
+      "risk_weighted_charges": 9104.723332,
+      "share_of_risk_weighted": 0.173694
+    },
+    {
+      "segment": "Two-year contract",
+      "current_customers": 1835.0,
+      "high_risk_customers": 1.0,
+      "average_risk": 0.029009,
+      "monthly_charges": 113414.85,
+      "risk_weighted_charges": 4356.532583,
+      "share_of_risk_weighted": 0.083111
+    },
+    {
+      "segment": "All current customers",
+      "current_customers": 5174.0,
+      "high_risk_customers": 411.0,
+      "average_risk": 0.145857,
+      "monthly_charges": 316985.75,
+      "risk_weighted_charges": 52418.282094,
+      "share_of_risk_weighted": 1.0
+    }
+  ]
+}

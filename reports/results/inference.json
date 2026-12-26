@@ -1,0 +1,610 @@
+{
+  "phone_service": {
+    "n_exposed": 6361,
+    "n_unexposed": 682,
+    "rate_exposed": 0.267096,
+    "rate_unexposed": 0.249267,
+    "difference": 0.01783,
+    "ci_low": -0.017642,
+    "ci_high": 0.050728,
+    "z_p": 0.316246,
+    "fisher_p": 0.337959,
+    "cohens_h": 0.040746,
+    "bootstrap_low": -0.016601,
+    "bootstrap_high": 0.052312,
+    "bootstrap_repeats": 5000
+  },
+  "phone_by_internet_type": {
+    "Cable": {
+      "n_exposed": 601,
+      "n_unexposed": 229,
+      "rate_exposed": 0.264559,
+      "rate_unexposed": 0.235808,
+      "difference": 0.028751,
+      "ci_low": -0.03924,
+      "ci_high": 0.091038,
+      "z_p": 0.396632,
+      "fisher_p": 0.42439,
+      "cohens_h": 0.066406
+    },
+    "DSL": {
+      "n_exposed": 1199,
+      "n_unexposed": 453,
+      "rate_exposed": 0.159299,
+      "rate_unexposed": 0.256071,
+      "difference": -0.096771,
+      "ci_low": -0.143243,
+      "ci_high": -0.052942,
+      "z_p": 6.45e-06,
+      "fisher_p": 1.05e-05,
+      "cohens_h": -0.24004
+    }
+  },
+  "phone_stratified": {
+    "odds_ratio": 0.728249,
+    "ci_low": 0.590949,
+    "ci_high": 0.897448,
+    "p": 0.002725,
+    "homogeneity_p": 0.000805
+  },
+  "phone_stratified_contract": {
+    "odds_ratio": 0.730372,
+    "ci_low": 0.580292,
+    "ci_high": 0.919266,
+    "p": 0.007337,
+    "homogeneity_p": 0.015358
+  },
+  "family": [
+    {
+      "index": "Tenure",
+      "test": "Mann-Whitney U",
+      "n": 7043,
+      "measure": "Cliff's delta",
+      "effect": -0.481885,
+      "low": -0.505521,
+      "high": -0.456973,
+      "size": "large",
+      "p": 3.39e-210,
+      "p_holm": 3.39e-209,
+      "reject": true,
+      "finding": "Churners: median 10 months; retained: 38 months"
+    },
+    {
+      "index": "Contract",
+      "test": "Chi-square",
+      "n": 7043,
+      "measure": "Cramér's V",
+      "effect": 0.453001,
+      "low": 0.436477,
+      "high": 0.47034,
+      "size": "medium",
+      "p": 0.0,
+      "p_holm": 0.0,
+      "reject": true,
+      "finding": "Month-to-month 45.8%, one-year 10.7%, two-year 2.5%"
+    },
+    {
+      "index": "Internet type",
+      "test": "Chi-square",
+      "n": 7043,
+      "measure": "Cramér's V",
+      "effect": 0.304687,
+      "low": 0.286789,
+      "high": 0.324928,
+      "size": "medium",
+      "p": 2.15e-141,
+      "p_holm": 1.94e-140,
+      "reject": true,
+      "finding": "Fiber 40.7%, cable 25.7%, DSL 18.6%, none 7.4%"
+    },
+    {
+      "index": "Online security*",
+      "test": "Chi-square",
+      "n": 5517,
+      "measure": "Cramér's V",
+      "effect": 0.280816,
+      "low": 0.25778,
+      "high": 0.303221,
+      "size": "small",
+      "p": 1.29e-96,
+      "p_holm": 1.03e-95,
+      "reject": true,
+      "finding": "14.6% with, 41.8% without"
+    },
+    {
+      "index": "Premium tech support*",
+      "test": "Chi-square",
+      "n": 5517,
+      "measure": "Cramér's V",
+      "effect": 0.274422,
+      "low": 0.250322,
+      "high": 0.297134,
+      "size": "small",
+      "p": 2.36e-92,
+      "p_holm": 1.42e-91,
+      "reject": true,
+      "finding": "15.2% with, 41.6% without"
+    },
+    {
+      "index": "Dependents",
+      "test": "Chi-square",
+      "n": 7043,
+      "measure": "Cramér's V",
+      "effect": 0.248542,
+      "low": 0.233399,
+      "high": 0.264026,
+      "size": "small",
+      "p": 1.28e-96,
+      "p_holm": 1.03e-95,
+      "reject": true,
+      "finding": "6.5% with, 32.6% without"
+    },
+    {
+      "index": "Monthly charge",
+      "test": "Mann-Whitney U",
+      "n": 7043,
+      "measure": "Cliff's delta",
+      "effect": 0.241571,
+      "low": 0.215899,
+      "high": 0.269246,
+      "size": "small",
+      "p": 3.31e-54,
+      "p_holm": 1.32e-53,
+      "reject": true,
+      "finding": "Higher overall; reverses within fiber and DSL"
+    },
+    {
+      "index": "Payment method",
+      "test": "Chi-square",
+      "n": 7043,
+      "measure": "Cramér's V",
+      "effect": 0.219014,
+      "low": 0.198647,
+      "high": 0.241386,
+      "size": "small",
+      "p": 4.37e-74,
+      "p_holm": 2.19e-73,
+      "reject": true,
+      "finding": "Credit card 14.5%, bank withdrawal 34.0%, mailed check 36.9%"
+    },
+    {
+      "index": "Age",
+      "test": "Mann-Whitney U",
+      "n": 7043,
+      "measure": "Cliff's delta",
+      "effect": 0.143526,
+      "low": 0.112626,
+      "high": 0.173727,
+      "size": "negligible",
+      "p": 3.19e-20,
+      "p_holm": 9.58e-20,
+      "reject": true,
+      "finding": "65 or older 41.7%, younger 23.6%"
+    },
+    {
+      "index": "Phone service",
+      "test": "Chi-square",
+      "n": 7043,
+      "measure": "Cramér's V",
+      "effect": 0.011942,
+      "low": 0.000662,
+      "high": 0.03551,
+      "size": "negligible",
+      "p": 0.316246,
+      "p_holm": 0.632492,
+      "reject": false,
+      "finding": "26.7% with, 24.9% without: no clear difference"
+    },
+    {
+      "index": "Gender",
+      "test": "Chi-square",
+      "n": 7043,
+      "measure": "Cramér's V",
+      "effect": 0.008612,
+      "low": 0.000305,
+      "high": 0.032574,
+      "size": "negligible",
+      "p": 0.469834,
+      "p_holm": 0.632492,
+      "reject": false,
+      "finding": "Female 26.9%, male 26.2%: no clear difference"
+    }
+  ],
+  "monthly_charge_within_internet_type": [
+    {
+      "index": "Fiber Optic",
+      "test": "Mann-Whitney U",
+      "n": 3035,
+      "statistic": 818064.0,
+      "p": 3.21e-35,
+      "measure": "Cliff's delta",
+      "effect": -0.264187,
+      "low": -0.301957,
+      "high": -0.220889,
+      "p_holm": 1.28e-34,
+      "size": "small"
+    },
+    {
+      "index": "Cable",
+      "test": "Mann-Whitney U",
+      "n": 830,
+      "statistic": 63673.5,
+      "p": 0.499637,
+      "measure": "Cliff's delta",
+      "effect": -0.031,
+      "low": -0.123453,
+      "high": 0.066017,
+      "p_holm": 0.499637,
+      "size": "negligible"
+    },
+    {
+      "index": "DSL",
+      "test": "Mann-Whitney U",
+      "n": 1652,
+      "statistic": 122561.0,
+      "p": 9.57e-29,
+      "measure": "Cliff's delta",
+      "effect": -0.406362,
+      "low": -0.470136,
+      "high": -0.348045,
+      "p_holm": 2.87e-28,
+      "size": "medium"
+    },
+    {
+      "index": "None",
+      "test": "Mann-Whitney U",
+      "n": 1526,
+      "statistic": 66820.5,
+      "p": 0.003881,
+      "measure": "Cliff's delta",
+      "effect": -0.163012,
+      "low": -0.260952,
+      "high": -0.05975,
+      "p_holm": 0.007762,
+      "size": "small"
+    }
+  ],
+  "adjusted_odds_ratios": [
+    {
+      "index": "Exactly one referral (vs two or more)",
+      "odds_ratio": 14.472526,
+      "low": 11.024039,
+      "high": 18.999752,
+      "p": 1.61e-82
+    },
+    {
+      "index": "Month-to-month (vs two-year)",
+      "odds_ratio": 13.171904,
+      "low": 9.359276,
+      "high": 18.537658,
+      "p": 1.78e-49
+    },
+    {
+      "index": "No referrals (vs two or more)",
+      "odds_ratio": 4.744222,
+      "low": 2.880812,
+      "high": 7.812949,
+      "p": 9.53e-10
+    },
+    {
+      "index": "One-year (vs two-year)",
+      "odds_ratio": 3.42356,
+      "low": 2.394528,
+      "high": 4.894813,
+      "p": 1.51e-11
+    },
+    {
+      "index": "Mailed check (vs credit card)",
+      "odds_ratio": 3.009359,
+      "low": 2.235702,
+      "high": 4.050737,
+      "p": 3.69e-13
+    },
+    {
+      "index": "Fiber (vs DSL)",
+      "odds_ratio": 2.287119,
+      "low": 1.86538,
+      "high": 2.804208,
+      "p": 1.79e-15
+    },
+    {
+      "index": "Aged 65 or older",
+      "odds_ratio": 2.080562,
+      "low": 1.714864,
+      "high": 2.524246,
+      "p": 1.1e-13
+    },
+    {
+      "index": "Bank withdrawal (vs credit card)",
+      "odds_ratio": 1.627407,
+      "low": 1.38473,
+      "high": 1.912613,
+      "p": 3.41e-09
+    },
+    {
+      "index": "Married",
+      "odds_ratio": 1.548166,
+      "low": 0.970694,
+      "high": 2.469179,
+      "p": 0.066493
+    },
+    {
+      "index": "Cable (vs DSL)",
+      "odds_ratio": 1.500658,
+      "low": 1.171381,
+      "high": 1.922495,
+      "p": 0.00132
+    },
+    {
+      "index": "Paperless billing",
+      "odds_ratio": 1.447906,
+      "low": 1.23736,
+      "high": 1.694278,
+      "p": 3.9e-06
+    },
+    {
+      "index": "Female (vs male)",
+      "odds_ratio": 1.03738,
+      "low": 0.902746,
+      "high": 1.192092,
+      "p": 0.604866
+    },
+    {
+      "index": "Phone service",
+      "odds_ratio": 0.832785,
+      "low": 0.640678,
+      "high": 1.082496,
+      "p": 0.171459
+    },
+    {
+      "index": "Premium tech support",
+      "odds_ratio": 0.783352,
+      "low": 0.653809,
+      "high": 0.938561,
+      "p": 0.00811
+    },
+    {
+      "index": "Tenure, per extra year",
+      "odds_ratio": 0.768361,
+      "low": 0.729046,
+      "high": 0.809796,
+      "p": 8.14e-23
+    },
+    {
+      "index": "Online security",
+      "odds_ratio": 0.710667,
+      "low": 0.592622,
+      "high": 0.852225,
+      "p": 0.000228
+    },
+    {
+      "index": "No internet (vs DSL)",
+      "odds_ratio": 0.422663,
+      "low": 0.316952,
+      "high": 0.563632,
+      "p": 4.51e-09
+    },
+    {
+      "index": "Has dependents",
+      "odds_ratio": 0.210963,
+      "low": 0.163462,
+      "high": 0.272268,
+      "p": 6.09e-33
+    }
+  ],
+  "adjusted_pseudo_r2": 0.394094,
+  "standardised_rates": [
+    {
+      "feature": "Contract",
+      "category": "Month-to-Month",
+      "observed": 0.458449,
+      "rate": 0.334746,
+      "low": 0.322634,
+      "high": 0.349122
+    },
+    {
+      "feature": "Contract",
+      "category": "One Year",
+      "observed": 0.107097,
+      "rate": 0.16433,
+      "low": 0.145256,
+      "high": 0.18539
+    },
+    {
+      "feature": "Contract",
+      "category": "Two Year",
+      "observed": 0.025491,
+      "rate": 0.069228,
+      "low": 0.053905,
+      "high": 0.089277
+    },
+    {
+      "feature": "Internet type",
+      "category": "Fiber Optic",
+      "observed": 0.407249,
+      "rate": 0.324522,
+      "low": 0.311662,
+      "high": 0.338242
+    },
+    {
+      "feature": "Internet type",
+      "category": "Cable",
+      "observed": 0.256627,
+      "rate": 0.270881,
+      "low": 0.245345,
+      "high": 0.297489
+    },
+    {
+      "feature": "Internet type",
+      "category": "DSL",
+      "observed": 0.185835,
+      "rate": 0.222172,
+      "low": 0.203821,
+      "high": 0.243023
+    },
+    {
+      "feature": "Internet type",
+      "category": "None",
+      "observed": 0.07405,
+      "rate": 0.134499,
+      "low": 0.114381,
+      "high": 0.156921
+    },
+    {
+      "feature": "Online security",
+      "category": "No",
+      "observed": 0.313296,
+      "rate": 0.273839,
+      "low": 0.265274,
+      "high": 0.28376
+    },
+    {
+      "feature": "Online security",
+      "category": "Yes",
+      "observed": 0.146112,
+      "rate": 0.235244,
+      "low": 0.219202,
+      "high": 0.254553
+    },
+    {
+      "feature": "Premium tech support",
+      "category": "No",
+      "observed": 0.311862,
+      "rate": 0.271493,
+      "low": 0.262738,
+      "high": 0.281024
+    },
+    {
+      "feature": "Premium tech support",
+      "category": "Yes",
+      "observed": 0.151663,
+      "rate": 0.243894,
+      "low": 0.22693,
+      "high": 0.262604
+    },
+    {
+      "feature": "Phone service",
+      "category": "No",
+      "observed": 0.249267,
+      "rate": 0.284206,
+      "low": 0.255269,
+      "high": 0.31108
+    },
+    {
+      "feature": "Phone service",
+      "category": "Yes",
+      "observed": 0.267096,
+      "rate": 0.263319,
+      "low": 0.255717,
+      "high": 0.27195
+    }
+  ],
+  "tenure_by_contract": {
+    "chi2": 97.360696,
+    "df": 2,
+    "p": 7.22e-22,
+    "odds_ratio_per_year": {
+      "Two Year": 1.479757,
+      "Month-to-Month": 0.661927,
+      "One Year": 1.019655
+    }
+  },
+  "charge_explained_by_services": 0.993375,
+  "odds_ratios_with_charge": [
+    {
+      "index": "Month-to-month (vs two-year)",
+      "without charge": 13.171904,
+      "with charge": 13.766073
+    },
+    {
+      "index": "One-year (vs two-year)",
+      "without charge": 3.42356,
+      "with charge": 3.339347
+    },
+    {
+      "index": "Cable (vs DSL)",
+      "without charge": 1.500658,
+      "with charge": 1.338305
+    },
+    {
+      "index": "Fiber (vs DSL)",
+      "without charge": 2.287119,
+      "with charge": 0.844873
+    },
+    {
+      "index": "No internet (vs DSL)",
+      "without charge": 0.422663,
+      "with charge": 1.250939
+    },
+    {
+      "index": "Bank withdrawal (vs credit card)",
+      "without charge": 1.627407,
+      "with charge": 1.520907
+    },
+    {
+      "index": "Mailed check (vs credit card)",
+      "without charge": 3.009359,
+      "with charge": 2.982275
+    },
+    {
+      "index": "charge",
+      "without charge": null,
+      "with charge": 1.408858
+    },
+    {
+      "index": "Has dependents",
+      "without charge": 0.210963,
+      "with charge": 0.214501
+    },
+    {
+      "index": "Female (vs male)",
+      "without charge": 1.03738,
+      "with charge": 1.034716
+    },
+    {
+      "index": "Married",
+      "without charge": 1.548166,
+      "with charge": 1.596343
+    },
+    {
+      "index": "Online security",
+      "without charge": 0.710667,
+      "with charge": 0.617214
+    },
+    {
+      "index": "Paperless billing",
+      "without charge": 1.447906,
+      "with charge": 1.358722
+    },
+    {
+      "index": "Phone service",
+      "without charge": 0.832785,
+      "with charge": 0.399783
+    },
+    {
+      "index": "No referrals (vs two or more)",
+      "without charge": 4.744222,
+      "with charge": 5.083985
+    },
+    {
+      "index": "Exactly one referral (vs two or more)",
+      "without charge": 14.472526,
+      "with charge": 14.541275
+    },
+    {
+      "index": "Aged 65 or older",
+      "without charge": 2.080562,
+      "with charge": 2.027945
+    },
+    {
+      "index": "Premium tech support",
+      "without charge": 0.783352,
+      "with charge": 0.609737
+    },
+    {
+      "index": "Tenure, per extra year",
+      "without charge": 0.768361,
+      "with charge": 0.700941
+    }
+  ]
+}
